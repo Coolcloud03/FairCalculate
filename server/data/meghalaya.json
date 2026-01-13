@@ -1,0 +1,19 @@
+{
+  "state": "Meghalaya",
+  "source": "Estimated – Derived from state transport baseline and common RTO practices",
+  "lastUpdated": "2025-02-01",
+  "disclaimer": "These fares are estimates for awareness only. Actual fares may vary by local RTO orders.",
+  "cities": [
+    {
+      "city": "Shillong",
+      "baseFare": 23,
+      "baseDistanceKm": 2,
+      "perKmRate": 11,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 25,
+      "nightTime": "22:00–06:00",
+      "authority": "Shillong RTO"
+    }
+  ]
+}
+

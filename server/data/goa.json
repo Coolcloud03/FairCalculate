@@ -1,0 +1,39 @@
+{
+  "state": "Goa",
+  "source": "Estimated – Derived from state transport baseline and common RTO practices",
+  "lastUpdated": "2025-02-01",
+  "disclaimer": "These fares are estimates for awareness only. Actual fares may vary by local RTO orders.",
+  "cities": [
+    {
+      "city": "Panaji",
+      "baseFare": 25,
+      "baseDistanceKm": 2,
+      "perKmRate": 13,
+      "waitingPerMinute": 1.2,
+      "nightSurchargePercent": 30,
+      "nightTime": "23:00–05:00",
+      "authority": "Panaji RTO"
+    },
+    {
+      "city": "Margao",
+      "baseFare": 24,
+      "baseDistanceKm": 2,
+      "perKmRate": 12,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 25,
+      "nightTime": "23:00–05:00",
+      "authority": "Margao RTO"
+    },
+    {
+      "city": "Vasco da Gama",
+      "baseFare": 24,
+      "baseDistanceKm": 2,
+      "perKmRate": 12,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 25,
+      "nightTime": "23:00–05:00",
+      "authority": "Vasco RTO"
+    }
+  ]
+}
+

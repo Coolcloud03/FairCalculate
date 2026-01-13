@@ -1,0 +1,19 @@
+{
+  "state": "Tripura",
+  "source": "Estimated – Derived from state transport baseline and common RTO practices",
+  "lastUpdated": "2025-02-01",
+  "disclaimer": "These fares are estimates for awareness only. Actual fares may vary by local RTO orders.",
+  "cities": [
+    {
+      "city": "Agartala",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Agartala RTO"
+    }
+  ]
+}
+

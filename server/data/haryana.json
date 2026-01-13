@@ -1,0 +1,99 @@
+{
+  "state": "Haryana",
+  "source": "Estimated – Derived from state transport baseline and common RTO practices",
+  "lastUpdated": "2025-02-01",
+  "disclaimer": "These fares are estimates for awareness only. Actual fares may vary by local RTO orders.",
+  "cities": [
+    {
+      "city": "Gurgaon",
+      "baseFare": 30,
+      "baseDistanceKm": 2,
+      "perKmRate": 15,
+      "waitingPerMinute": 1.5,
+      "nightSurchargePercent": 25,
+      "nightTime": "23:00–05:00",
+      "authority": "Gurgaon RTO"
+    },
+    {
+      "city": "Faridabad",
+      "baseFare": 28,
+      "baseDistanceKm": 2,
+      "perKmRate": 14,
+      "waitingPerMinute": 1.5,
+      "nightSurchargePercent": 25,
+      "nightTime": "23:00–05:00",
+      "authority": "Faridabad RTO"
+    },
+    {
+      "city": "Panipat",
+      "baseFare": 24,
+      "baseDistanceKm": 2,
+      "perKmRate": 12,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Panipat RTO"
+    },
+    {
+      "city": "Ambala",
+      "baseFare": 23,
+      "baseDistanceKm": 2,
+      "perKmRate": 11,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Ambala RTO"
+    },
+    {
+      "city": "Yamunanagar",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Yamunanagar RTO"
+    },
+    {
+      "city": "Rohtak",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Rohtak RTO"
+    },
+    {
+      "city": "Hisar",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Hisar RTO"
+    },
+    {
+      "city": "Karnal",
+      "baseFare": 23,
+      "baseDistanceKm": 2,
+      "perKmRate": 11,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Karnal RTO"
+    },
+    {
+      "city": "Sonipat",
+      "baseFare": 23,
+      "baseDistanceKm": 2,
+      "perKmRate": 11,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Sonipat RTO"
+    }
+  ]
+}
+

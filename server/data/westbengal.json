@@ -1,0 +1,69 @@
+{
+  "state": "West Bengal",
+  "source": "Estimated – Derived from state transport baseline and common RTO practices",
+  "lastUpdated": "2025-02-01",
+  "disclaimer": "These fares are estimates for awareness only. Actual fares may vary by local RTO orders.",
+  "cities": [
+    {
+      "city": "Kolkata",
+      "baseFare": 30,
+      "baseDistanceKm": 2,
+      "perKmRate": 15,
+      "waitingPerMinute": 1.5,
+      "nightSurchargePercent": 25,
+      "nightTime": "23:00–05:00",
+      "authority": "Kolkata RTO"
+    },
+    {
+      "city": "Howrah",
+      "baseFare": 28,
+      "baseDistanceKm": 2,
+      "perKmRate": 14,
+      "waitingPerMinute": 1.5,
+      "nightSurchargePercent": 25,
+      "nightTime": "23:00–05:00",
+      "authority": "Howrah RTO"
+    },
+    {
+      "city": "Durgapur",
+      "baseFare": 23,
+      "baseDistanceKm": 2,
+      "perKmRate": 11,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Durgapur RTO"
+    },
+    {
+      "city": "Asansol",
+      "baseFare": 23,
+      "baseDistanceKm": 2,
+      "perKmRate": 11,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Asansol RTO"
+    },
+    {
+      "city": "Siliguri",
+      "baseFare": 24,
+      "baseDistanceKm": 2,
+      "perKmRate": 12,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 25,
+      "nightTime": "23:00–05:00",
+      "authority": "Siliguri RTO"
+    },
+    {
+      "city": "Bardhaman",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Bardhaman RTO"
+    }
+  ]
+}
+

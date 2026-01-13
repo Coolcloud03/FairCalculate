@@ -1,0 +1,109 @@
+{
+  "state": "Andhra Pradesh",
+  "source": "Estimated – Derived from state transport baseline and common RTO practices",
+  "lastUpdated": "2025-02-01",
+  "disclaimer": "These fares are estimates for awareness only. Actual fares may vary by local RTO orders.",
+  "cities": [
+    {
+      "city": "Visakhapatnam",
+      "baseFare": 25,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 14,
+      "waitingPerMinute": 1.2,
+      "nightSurchargePercent": 25,
+      "nightTime": "23:00–05:00",
+      "authority": "Visakhapatnam RTO"
+    },
+    {
+      "city": "Vijayawada",
+      "baseFare": 24,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 13,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 25,
+      "nightTime": "23:00–05:00",
+      "authority": "Vijayawada RTO"
+    },
+    {
+      "city": "Guntur",
+      "baseFare": 23,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 12,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Guntur RTO"
+    },
+    {
+      "city": "Nellore",
+      "baseFare": 22,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 11,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Nellore RTO"
+    },
+    {
+      "city": "Kurnool",
+      "baseFare": 22,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 11,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Kurnool RTO"
+    },
+    {
+      "city": "Rajahmundry",
+      "baseFare": 22,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 11,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Rajahmundry RTO"
+    },
+    {
+      "city": "Tirupati",
+      "baseFare": 23,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 12,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Tirupati RTO"
+    },
+    {
+      "city": "Kakinada",
+      "baseFare": 22,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 11,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Kakinada RTO"
+    },
+    {
+      "city": "Kadapa",
+      "baseFare": 21,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Kadapa RTO"
+    },
+    {
+      "city": "Anantapur",
+      "baseFare": 21,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Anantapur RTO"
+    }
+  ]
+}
+

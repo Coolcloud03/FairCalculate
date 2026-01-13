@@ -1,0 +1,29 @@
+{
+  "state": "Ladakh",
+  "source": "Estimated – Derived from state transport baseline and common RTO practices",
+  "lastUpdated": "2025-02-01",
+  "disclaimer": "These fares are estimates for awareness only. Actual fares may vary by local RTO orders.",
+  "cities": [
+    {
+      "city": "Leh",
+      "baseFare": 26,
+      "baseDistanceKm": 2,
+      "perKmRate": 14,
+      "waitingPerMinute": 1.5,
+      "nightSurchargePercent": 30,
+      "nightTime": "22:00–06:00",
+      "authority": "Leh RTO"
+    },
+    {
+      "city": "Kargil",
+      "baseFare": 25,
+      "baseDistanceKm": 2,
+      "perKmRate": 13,
+      "waitingPerMinute": 1.2,
+      "nightSurchargePercent": 30,
+      "nightTime": "22:00–06:00",
+      "authority": "Kargil RTO"
+    }
+  ]
+}
+

@@ -1,0 +1,108 @@
+{
+  "state": "Karnataka",
+  "source": "Estimated – Derived from state transport baseline and common RTO practices",
+  "lastUpdated": "2025-02-01",
+  "disclaimer": "These fares are estimates for awareness only. Actual fares may vary by local RTO orders.",
+  "cities": [
+    {
+      "city": "Bengaluru",
+      "baseFare": 30,
+      "baseDistanceKm": 2,
+      "perKmRate": 15,
+      "waitingPerMinute": 1.5,
+      "nightSurchargePercent": 20,
+      "nightTime": "22:00–06:00",
+      "authority": "Bengaluru RTO"
+    },
+    {
+      "city": "Mysuru",
+      "baseFare": 24,
+      "baseDistanceKm": 2,
+      "perKmRate": 12,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "22:00–06:00",
+      "authority": "Mysuru RTO"
+    },
+    {
+      "city": "Hubballi",
+      "baseFare": 23,
+      "baseDistanceKm": 2,
+      "perKmRate": 11,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "22:00–06:00",
+      "authority": "Hubballi RTO"
+    },
+    {
+      "city": "Mangaluru",
+      "baseFare": 23,
+      "baseDistanceKm": 2,
+      "perKmRate": 11,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "22:00–06:00",
+      "authority": "Mangaluru RTO"
+    },
+    {
+      "city": "Belagavi",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "22:00–06:00",
+      "authority": "Belagavi RTO"
+    },
+    {
+      "city": "Kalaburagi",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "22:00–06:00",
+      "authority": "Kalaburagi RTO"
+    },
+    {
+      "city": "Davangere",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "22:00–06:00",
+      "authority": "Davangere RTO"
+    },
+    {
+      "city": "Ballari",
+      "baseFare": 21,
+      "baseDistanceKm": 2,
+      "perKmRate": 9,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "22:00–06:00",
+      "authority": "Ballari RTO"
+    },
+    {
+      "city": "Vijayapura",
+      "baseFare": 21,
+      "baseDistanceKm": 2,
+      "perKmRate": 9,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "22:00–06:00",
+      "authority": "Vijayapura RTO"
+    },
+    {
+      "city": "Shivamogga",
+      "baseFare": 21,
+      "baseDistanceKm": 2,
+      "perKmRate": 9,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "22:00–06:00",
+      "authority": "Shivamogga RTO"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "state": "Assam",
+  "source": "Estimated – Derived from state transport baseline and common RTO practices",
+  "lastUpdated": "2025-02-01",
+  "disclaimer": "These fares are estimates for awareness only. Actual fares may vary by local RTO orders.",
+  "cities": [
+    {
+      "city": "Guwahati",
+      "baseFare": 25,
+      "baseDistanceKm": 2,
+      "perKmRate": 12,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 25,
+      "nightTime": "23:00–05:00",
+      "authority": "Guwahati RTO"
+    },
+    {
+      "city": "Silchar",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Silchar RTO"
+    },
+    {
+      "city": "Dibrugarh",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Dibrugarh RTO"
+    },
+    {
+      "city": "Jorhat",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Jorhat RTO"
+    },
+    {
+      "city": "Nagaon",
+      "baseFare": 21,
+      "baseDistanceKm": 2,
+      "perKmRate": 9,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Nagaon RTO"
+    },
+    {
+      "city": "Tinsukia",
+      "baseFare": 21,
+      "baseDistanceKm": 2,
+      "perKmRate": 9,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Tinsukia RTO"
+    }
+  ]
+}
+

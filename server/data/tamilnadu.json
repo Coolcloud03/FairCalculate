@@ -1,0 +1,98 @@
+{
+  "state": "Tamil Nadu",
+  "source": "Estimated – Derived from state transport baseline and common RTO practices",
+  "lastUpdated": "2025-02-01",
+  "disclaimer": "These fares are estimates for awareness only. Actual fares may vary by local RTO orders.",
+  "cities": [
+    {
+      "city": "Chennai",
+      "baseFare": 30,
+      "baseDistanceKm": 2,
+      "perKmRate": 14,
+      "waitingPerMinute": 1.5,
+      "nightSurchargePercent": 25,
+      "nightTime": "23:00–05:00",
+      "authority": "Chennai RTO"
+    },
+    {
+      "city": "Coimbatore",
+      "baseFare": 24,
+      "baseDistanceKm": 2,
+      "perKmRate": 12,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Coimbatore RTO"
+    },
+    {
+      "city": "Madurai",
+      "baseFare": 23,
+      "baseDistanceKm": 2,
+      "perKmRate": 11,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Madurai RTO"
+    },
+    {
+      "city": "Tiruchirappalli",
+      "baseFare": 23,
+      "baseDistanceKm": 2,
+      "perKmRate": 11,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Tiruchirappalli RTO"
+    },
+    {
+      "city": "Salem",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Salem RTO"
+    },
+    {
+      "city": "Tirunelveli",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Tirunelveli RTO"
+    },
+    {
+      "city": "Erode",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Erode RTO"
+    },
+    {
+      "city": "Vellore",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Vellore RTO"
+    },
+    {
+      "city": "Dindigul",
+      "baseFare": 21,
+      "baseDistanceKm": 2,
+      "perKmRate": 9,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "23:00–05:00",
+      "authority": "Dindigul RTO"
+    }
+  ]
+}

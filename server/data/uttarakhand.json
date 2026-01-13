@@ -1,0 +1,59 @@
+{
+  "state": "Uttarakhand",
+  "source": "Estimated – Derived from state transport baseline and common RTO practices",
+  "lastUpdated": "2025-02-01",
+  "disclaimer": "These fares are estimates for awareness only. Actual fares may vary by local RTO orders.",
+  "cities": [
+    {
+      "city": "Dehradun",
+      "baseFare": 25,
+      "baseDistanceKm": 2,
+      "perKmRate": 12,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 25,
+      "nightTime": "22:00–06:00",
+      "authority": "Dehradun RTO"
+    },
+    {
+      "city": "Haridwar",
+      "baseFare": 24,
+      "baseDistanceKm": 2,
+      "perKmRate": 12,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 25,
+      "nightTime": "22:00–06:00",
+      "authority": "Haridwar RTO"
+    },
+    {
+      "city": "Haldwani",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "22:00–06:00",
+      "authority": "Haldwani RTO"
+    },
+    {
+      "city": "Rishikesh",
+      "baseFare": 24,
+      "baseDistanceKm": 2,
+      "perKmRate": 12,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 25,
+      "nightTime": "22:00–06:00",
+      "authority": "Rishikesh RTO"
+    },
+    {
+      "city": "Roorkee",
+      "baseFare": 22,
+      "baseDistanceKm": 2,
+      "perKmRate": 10,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "22:00–06:00",
+      "authority": "Roorkee RTO"
+    }
+  ]
+}
+

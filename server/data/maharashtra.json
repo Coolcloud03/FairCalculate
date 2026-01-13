@@ -1,0 +1,178 @@
+{
+  "state": "Maharashtra",
+  "source": "Maharashtra Transport Department – Auto Rickshaw Tariff Card (Baseline Applied)",
+  "lastUpdated": "2025-02-01",
+  "note": "City-wise values are estimated based on state tariff and common RTO practices. Actual fares may vary.",
+  "cities": [
+    {
+      "city": "Mumbai",
+      "baseFare": 26,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 17.14,
+      "waitingPerMinute": 1.5,
+      "nightSurchargePercent": 25,
+      "nightTime": "00:00–05:00",
+      "authority": "Mumbai RTO"
+    },
+    {
+      "city": "Thane",
+      "baseFare": 26,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 17.14,
+      "waitingPerMinute": 1.5,
+      "nightSurchargePercent": 25,
+      "nightTime": "00:00–05:00",
+      "authority": "Thane RTO"
+    },
+    {
+      "city": "Navi Mumbai",
+      "baseFare": 26,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 17.14,
+      "waitingPerMinute": 1.5,
+      "nightSurchargePercent": 25,
+      "nightTime": "00:00–05:00",
+      "authority": "Vashi RTO"
+    },
+    {
+      "city": "Pune",
+      "baseFare": 26,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 17.0,
+      "waitingPerMinute": 1.5,
+      "nightSurchargePercent": 25,
+      "nightTime": "00:00–05:00",
+      "authority": "Pune RTO"
+    },
+    {
+      "city": "Pimpri-Chinchwad",
+      "baseFare": 26,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 17.0,
+      "waitingPerMinute": 1.5,
+      "nightSurchargePercent": 25,
+      "nightTime": "00:00–05:00",
+      "authority": "PCMC RTO"
+    },
+    {
+      "city": "Nagpur",
+      "baseFare": 25,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 16.0,
+      "waitingPerMinute": 1.2,
+      "nightSurchargePercent": 25,
+      "nightTime": "00:00–05:00",
+      "authority": "Nagpur RTO"
+    },
+    {
+      "city": "Nashik",
+      "baseFare": 25,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 16.0,
+      "waitingPerMinute": 1.2,
+      "nightSurchargePercent": 25,
+      "nightTime": "00:00–05:00",
+      "authority": "Nashik RTO"
+    },
+    {
+      "city": "Aurangabad (Chhatrapati Sambhajinagar)",
+      "baseFare": 24,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 15.5,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "00:00–05:00",
+      "authority": "Aurangabad RTO"
+    },
+    {
+      "city": "Solapur",
+      "baseFare": 24,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 15.0,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "00:00–05:00",
+      "authority": "Solapur RTO"
+    },
+    {
+      "city": "Kolhapur",
+      "baseFare": 24,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 15.0,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "00:00–05:00",
+      "authority": "Kolhapur RTO"
+    },
+    {
+      "city": "Sangli",
+      "baseFare": 23,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 14.5,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "00:00–05:00",
+      "authority": "Sangli RTO"
+    },
+    {
+      "city": "Satara",
+      "baseFare": 23,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 14.5,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "00:00–05:00",
+      "authority": "Satara RTO"
+    },
+    {
+      "city": "Jalgaon",
+      "baseFare": 23,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 14.5,
+      "waitingPerMinute": 1.0,
+      "nightSurchargePercent": 20,
+      "nightTime": "00:00–05:00",
+      "authority": "Jalgaon RTO"
+    },
+    {
+      "city": "Akola",
+      "baseFare": 23,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 14.0,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "00:00–05:00",
+      "authority": "Akola RTO"
+    },
+    {
+      "city": "Amravati",
+      "baseFare": 23,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 14.0,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "00:00–05:00",
+      "authority": "Amravati RTO"
+    },
+    {
+      "city": "Latur",
+      "baseFare": 22,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 13.5,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "00:00–05:00",
+      "authority": "Latur RTO"
+    },
+    {
+      "city": "Nanded",
+      "baseFare": 22,
+      "baseDistanceKm": 1.5,
+      "perKmRate": 13.5,
+      "waitingPerMinute": 0.8,
+      "nightSurchargePercent": 20,
+      "nightTime": "00:00–05:00",
+      "authority": "Nanded RTO"
+    }
+  ]
+}
